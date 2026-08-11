@@ -1,0 +1,11 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# temporary preview artifacts
+_preview_*.png
+*.tmp
+
+# logs
+*.log
