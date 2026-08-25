@@ -109,6 +109,8 @@ const I18N = {
     foot_tagline: '一个关于普朗克常数的中英双语科普站点，致敬 1900 年那个"绝望的尝试"。',
     foot_host: '主机名 6 · 域名 62607015.com',
     foot_since: 'Planck · 1858–1947',
+    foot_copy_prefix: '© 2026 版权所有 · ',
+    foot_owner: '放鹅的刘工',
     foot_back: '↑ 返回顶部 / Back to top',
   },
 
@@ -208,6 +210,8 @@ const I18N = {
     foot_tagline: 'A bilingual primer on the Planck constant — a tribute to that “act of desperation” in 1900.',
     foot_host: 'host 6 · domain 62607015.com',
     foot_since: 'Planck · 1858–1947',
+    foot_copy_prefix: '© 2026 All rights reserved · ',
+    foot_owner: 'Goosetrail Liu',
     foot_back: '↑ Back to top',
   }
 };
