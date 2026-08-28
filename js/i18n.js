@@ -22,8 +22,8 @@ const I18N = {
 
     /* 00 overview */
     ov_title: '一串数字，一道分界线',
-    ov_p1: '6.62607015×10⁻³⁴ J·s，这是普朗克常数 h 的精确值。2019 年 5 月 20 日起，它不再是一个测量出来的近似值，而是被国际单位制（SI）"定义"为这个数——精确到末位，没有不确定度。',
-    ov_p2: '这个常数诞生于 1900 年，是马克斯·普朗克为了解释黑体辐射而引入的"权宜之计"。他起初未必意识到，自己撕开的是一整座量子力学的版图。在随后的一个多世纪里，h 串联起了光电效应、原子光谱、波粒二象性与不确定原理，最终又反过来成为定义"一千克"的基石。',
+    ov_p1: '6.62607015×10⁻³⁴ J·s，这是普朗克常数 h 的精确值。2019 年 5 月 20 日起，它不再是一个测量出来的近似值，而是被国际单位制（SI）“定义”为这个数——精确到末位，没有不确定度。',
+    ov_p2: '这个常数诞生于 1900 年，是马克斯·普朗克为了解释黑体辐射而引入的“权宜之计”。他起初未必意识到，自己撕开的是一整座量子力学的版图。在随后的一个多世纪里，h 串联起了光电效应、原子光谱、波粒二象性与不确定原理，最终又反过来成为定义“一千克”的基石。',
     ov_f1_k: '精确值',
     ov_f2_k: '常用形式',
     ov_f2_v: 'ℏ = h / 2π',
@@ -34,10 +34,10 @@ const I18N = {
     /* 01 blackbody */
     bb_title: '黑体辐射：经典物理的暗礁',
     bb_p1: '19 世纪末，物理学家们试图回答一个看似简单的问题：一个理想黑体（能完全吸收一切入射辐射的物体）在不同温度下，辐射出的能量如何随频率分布？实验曲线已经测得很清楚，但理论却怎么也对不上。',
-    bb_p2: '瑞利与金斯从经典电磁理论出发，假设腔内每个电磁驻波模式平均携带 k_BT 的能量，得到了瑞利-金斯公式：',
+    bb_p2: '瑞利与金斯依据经典统计力学的能量均分定理，认为腔内每个电磁驻波模式平均携带 k_BT 的能量，由此得到了瑞利-金斯公式：',
     bb_eq1_tag: '瑞利-金斯公式',
     bb_eq1_note: 'u(ν,T) 为能量密度，ν 为频率，c 为光速，k_B 为玻尔兹曼常数，T 为温度。',
-    bb_p3: '这个公式在低频（长波）区域与实验吻合得很好，可一旦频率升高，ν² 项让能量密度趋向无穷大——这在物理上完全荒谬：一个炉子不可能辐射出无穷大的能量。这便是著名的"紫外灾变"。',
+    bb_p3: '这个公式在低频（长波）区域与实验吻合得很好，可一旦频率升高，ν² 项让能量密度趋向无穷大——这在物理上完全荒谬：一个炉子不可能辐射出无穷大的能量。这便是著名的“紫外灾变”。',
     bb_eq2_tag: '维恩近似',
     bb_eq2_note: '维恩近似在短波（高频）区域吻合良好，却在长波区域偏离实验，二者各管一端。',
     bb_p4: '维恩此前提出的经验公式恰恰相反：高频区贴合，低频区失准。两条公式各自只能描述一半的光谱，经典物理在这里露出了难堪的裂缝。',
@@ -49,7 +49,7 @@ const I18N = {
     qh_p2: '经过数周的推导，普朗克不得不接受一个令他本人不安的结论：必须假设振子辐射或吸收能量时，能量不是连续可分的，而是以某个最小单位的整数倍进行。这个最小单位与频率成正比，比例系数就是 h。',
     qh_eq_tag: '普朗克-爱因斯坦关系',
     qh_eq_note: 'ν 为频率，h 即普朗克常数。能量只能取 hν 的整数倍：E = n hν (n = 0,1,2,…)。',
-    qh_p3: '1900 年 12 月 14 日，普朗克在柏林德国物理学会上宣读论文，正式提出能量量子化假说。这一天被公认为量子力学的诞生日。普朗克本人长期对量子的"真实物理性"心存疑虑，称其为"一个绝望的尝试"。',
+    qh_p3: '1900 年 12 月 14 日，普朗克在柏林德国物理学会上宣读论文，正式提出能量量子化假说。这一天被公认为量子力学的诞生日。普朗克本人长期对量子的“真实物理性”心存疑虑，称其为“一个绝望的尝试”。',
     qh_p4: '五年后，爱因斯坦大胆地把量子假说从发射机制推广到辐射本身：光本身就是一束量子（光子），每个光子携带 hν 的能量。借此他解释了经典物理无法说明的光电效应，让 h 从黑体辐射的角落走向了整个物理学舞台。',
     qh_tl1: '普朗克提出能拟合全谱的黑体辐射公式。',
     qh_tl2: '正式提出能量量子化假说，量子力学诞生。',
@@ -71,11 +71,11 @@ const I18N = {
 
     /* 04 SI redefinition */
     si_title: '反过来定义一千克',
-    si_p1: '普朗克常数的故事并未止步于解释辐射。一百多年后，它从"被测量"变成了"定义者"——2019 年的 SI 改革中，千克不再依赖巴黎的那块铂铱合金圆柱（国际千克原器），而是由 h 来定义。',
+    si_p1: '普朗克常数的故事并未止步于解释辐射。一百多年后，它从“被测量”变成了“定义者”——2019 年的 SI 改革中，千克不再依赖巴黎的那块铂铱合金圆柱（国际千克原器），而是由 h 来定义。',
     si_p2: '核心思想是：用基布尔天平（Kibble balance）把质量与电功率联系起来，而电功率又通过约瑟夫森效应和量子霍尔效应被 h 和基本电荷 e 锁定。于是只要把 h 固定为精确值，一千克就被确定下来了。',
     si_eq_tag: 'h 的精确值',
     si_eq_note: '自 2019-05-20 起，h 的数值被定义为精确常数，不再带有测量不确定度。',
-    si_p3: '这是计量学的一次范式转移：从"人造实物基准"走向"自然界基本常数基准"。铂铱原器会磨损、会沾污、会随时间漂移；而 h 不会。全世界的实验室从此都能各自复现一千克，而不必飞去巴黎比对。',
+    si_p3: '这是计量学的一次范式转移：从“人造实物基准”走向“自然界基本常数基准”。铂铱原器会磨损、会沾污、会随时间漂移；而 h 不会。全世界的实验室从此都能各自复现一千克，而不必飞去巴黎比对。',
     si_p4: '同一轮改革中，安培、开尔文、摩尔也分别由 e、k_B、N_A 重新定义。七个 SI 基本单位中的六个，如今都建立在不变的自然常数之上：',
     si_u1: '定义千克 (kg)',
     si_u2: '定义安培 (A)',
@@ -83,7 +83,7 @@ const I18N = {
     si_u4: '定义摩尔 (mol)',
     si_u5: '定义秒 (s)',
     si_u6: '定义坎德拉 (cd) 系数',
-    si_p5: '回望这一刻，颇有一种诗意的闭环：当年普朗克为了解释一块"虚拟黑体"引入的常数，最终定义了人类最基本的质量单位。理论物理的火种，烧回了计量学的炉膛。',
+    si_p5: '回望这一刻，颇有一种诗意的闭环：当年普朗克为了解释一块“虚拟黑体”引入的常数，最终定义了人类最基本的质量单位。理论物理的火种，烧回了计量学的炉膛。',
 
     /* 05 legacy */
     lg_title: 'h 的余波：一座量子力学的版图',
@@ -98,7 +98,7 @@ const I18N = {
     lg_c4_t: '不确定原理',
     lg_c4_d: '海森堡指出，位置与动量不能同时精确确定，其乘积的下界由 ℏ 给出——量子的根本特征。',
     lg_pu_t: '普朗克单位制：用 h、G、c 丈量宇宙',
-    lg_pu_d: '把 h（量子）、G（引力）、c（相对论）三者组合，可以得到一套"自然单位"。它们标记了已知物理定律的适用边界：在普朗克尺度之下，量子引力效应将不可忽略，而现有理论尚不能完整描述。',
+    lg_pu_d: '把 h（量子）、G（引力）、c（相对论）三者组合，可以得到一套“自然单位”。它们标记了已知物理定律的适用边界：在普朗克尺度之下，量子引力效应将不可忽略，而现有理论尚不能完整描述。',
     lg_pu1_k: '普朗克长度',
     lg_pu2_k: '普朗克时间',
     lg_pu3_k: '普朗克质量',
@@ -106,8 +106,8 @@ const I18N = {
     lg_close: '从一块黑体的辐射曲线，到千克的标准，再到宇宙最小的可测尺度——6.62607015×10⁻³⁴ 这个小到不可思议的数字，丈量了从日常到极微、从工程到宇宙的整条光谱。',
 
     /* footer */
-    foot_tagline: '一个关于普朗克常数的中英双语科普站点，致敬 1900 年那个"绝望的尝试"。',
-    foot_host: '主机名 6 · 域名 62607015.com',
+    foot_tagline: '一个关于普朗克常数的中英双语科普站点，致敬 1900 年那个“绝望的尝试”。',
+    foot_host: '完整域名 6.62607015.com',
     foot_since: 'Planck · 1858–1947',
     foot_copy_prefix: '© 2026 版权所有 · ',
     foot_owner: '放鹅的刘工',
@@ -140,7 +140,7 @@ const I18N = {
 
     bb_title: 'Blackbody Radiation: a reef for classical physics',
     bb_p1: 'By the late 19th century, physicists faced a deceptively simple question: how is the energy radiated by an ideal blackbody — one that perfectly absorbs all incident radiation — distributed across frequencies at a given temperature? The experimental curve was measured cleanly, yet no theory could reproduce it.',
-    bb_p2: 'Starting from classical electromagnetism, Rayleigh and Jeans assumed each standing-wave mode in the cavity carries an average energy k_BT, yielding the Rayleigh–Jeans law:',
+    bb_p2: 'Applying the classical equipartition theorem of statistical mechanics, Rayleigh and Jeans assigned each standing-wave mode in the cavity an average energy k_BT, yielding the Rayleigh–Jeans law:',
     bb_eq1_tag: 'Rayleigh–Jeans law',
     bb_eq1_note: 'u(ν,T) is the energy density, ν the frequency, c the speed of light, k_B Boltzmann’s constant, T the temperature.',
     bb_p3: 'This formula agrees with experiment at low frequencies (long wavelengths), but as the frequency climbs the ν² term drives the energy density to infinity — physically absurd: a furnace cannot radiate infinite energy. This is the famous ultraviolet catastrophe.',
@@ -208,7 +208,7 @@ const I18N = {
     lg_close: 'From the radiation curve of a blackbody, to the standard of the kilogram, to the smallest measurable scale of the cosmos — the incomprehensibly small number 6.62607015×10⁻³⁴ measures the whole spectrum from the everyday to the utterly microscopic, from engineering to the universe.',
 
     foot_tagline: 'A bilingual primer on the Planck constant — a tribute to that “act of desperation” in 1900.',
-    foot_host: 'host 6 · domain 62607015.com',
+    foot_host: 'full domain: 6.62607015.com',
     foot_since: 'Planck · 1858–1947',
     foot_copy_prefix: '© 2026 All rights reserved · ',
     foot_owner: 'Goosetrail Liu',
