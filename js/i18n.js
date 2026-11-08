@@ -211,7 +211,7 @@ const I18N = {
     foot_host: 'full domain: 6.62607015.com',
     foot_since: 'Planck · 1858–1947',
     foot_copy_prefix: '© 2026 All rights reserved · ',
-    foot_owner: 'Goosetrail Liu',
+    foot_owner: 'Liu the Gooseherd',
     foot_back: '↑ Back to top',
   }
 };
