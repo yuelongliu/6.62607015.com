@@ -22,6 +22,11 @@
       b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
     });
     localStorage.setItem('planck-lang', lang);
+    const nowYear = new Date().getFullYear();
+    const yearText = nowYear > 2026 ? `2026-${nowYear}` : '2026';
+    document.querySelectorAll('.copyright-year').forEach(el => {
+      el.textContent = yearText;
+    });
   }
 
   langButtons.forEach(b => {
