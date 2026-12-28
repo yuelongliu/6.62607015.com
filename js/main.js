@@ -14,7 +14,7 @@
 
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
-      if (dict[key] != null) el.textContent = dict[key];
+      if (dict[key] != null) el.innerHTML = dict[key];
     });
 
     langButtons.forEach(b => {
