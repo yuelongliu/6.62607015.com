@@ -1,0 +1,10 @@
+{
+  "name": "6-62607015-com",
+  "main": "worker.js",
+  "compatibility_date": "2026-08-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/", "/index.html"]
+  }
+}
